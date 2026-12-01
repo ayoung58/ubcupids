@@ -114,7 +114,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               Find your Valentine&apos;s Day match at UBC
             </p>
             <p className="text-slate-500 max-w-lg mx-auto">
-              Anonymous matsching service for UBC students. <br />
+              Anonymous matching service for UBC students. <br />
               Complete a compatibility questionnaire to match with someone for
               Valentine&apos;s Day 2026, help create romance as a Cupid, or
               both!
